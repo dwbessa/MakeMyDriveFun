@@ -1,6 +1,4 @@
-# MakeMyDriveFun - Clean Architecture Implementation
-
-This iOS application has been refactored to follow Clean Code and Clean Architecture principles, providing a maintainable and testable codebase.
+# MakeMyDriveFun
 
 ## Architecture Overview
 
