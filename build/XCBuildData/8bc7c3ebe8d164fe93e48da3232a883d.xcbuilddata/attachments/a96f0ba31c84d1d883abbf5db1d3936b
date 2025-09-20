@@ -1,0 +1,198 @@
+{
+  "" : {
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/MakeMyDriveFun-master.dia",
+    "emit-module-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/MakeMyDriveFun-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/MakeMyDriveFun-master-emit-module.dia",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/MakeMyDriveFun-master.swiftdeps"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/AppDelegate.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/AppDelegate.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/AppDelegate.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/AppDelegate.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/AppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/AppDelegate~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/DI/DependencyContainer.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/DependencyContainer.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/DependencyContainer.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/DependencyContainer.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/DependencyContainer.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/DependencyContainer.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/DependencyContainer.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/DependencyContainer.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/DependencyContainer~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Data/DataSources/RouteRemoteDataSource.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRemoteDataSource.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRemoteDataSource.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRemoteDataSource.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRemoteDataSource.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRemoteDataSource.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRemoteDataSource.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRemoteDataSource.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRemoteDataSource~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Data/Models/RouteDataModels.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteDataModels.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteDataModels.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteDataModels.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteDataModels.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteDataModels.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteDataModels.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteDataModels.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteDataModels~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Data/Repositories/RouteRepository.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepository.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepository.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepository.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepository.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepository.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepository.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepository.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepository~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Domain/Entities/Route.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Route.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Route.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Route.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Route.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Route.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Route.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Route.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Route~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Domain/Repositories/RouteRepositoryProtocol.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepositoryProtocol.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepositoryProtocol.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepositoryProtocol.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepositoryProtocol.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepositoryProtocol.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepositoryProtocol.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepositoryProtocol.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteRepositoryProtocol~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Domain/UseCases/GetRouteUseCase.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GetRouteUseCase.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GetRouteUseCase.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GetRouteUseCase.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GetRouteUseCase.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GetRouteUseCase.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GetRouteUseCase.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GetRouteUseCase.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GetRouteUseCase~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Infrastructure/Location/LocationService.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/LocationService.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/LocationService.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/LocationService.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/LocationService.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/LocationService.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/LocationService.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/LocationService.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/LocationService~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Infrastructure/Network/NetworkService.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/NetworkService.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/NetworkService.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/NetworkService.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/NetworkService.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/NetworkService.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/NetworkService.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/NetworkService.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/NetworkService~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Presentation/Common/Configuration.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Configuration.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Configuration.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Configuration.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Configuration.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Configuration.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Configuration.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Configuration.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Configuration~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Presentation/Common/Constants.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Constants.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Constants.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Constants.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Constants.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Constants.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Constants.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Constants.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Constants~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Presentation/Common/Extensions.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Extensions.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Extensions.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Extensions.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Extensions.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Extensions.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Extensions.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Extensions.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/Extensions~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Presentation/FunLocations/FunLocationsViewController.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewController.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewController.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewController.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewController.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewController.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewController.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewController.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewController~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Presentation/FunLocations/FunLocationsViewModel.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewModel.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewModel.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewModel.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewModel.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewModel.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewModel.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewModel.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/FunLocationsViewModel~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Presentation/RouteSearch/RouteSearchViewController.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewController.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewController.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewController.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewController.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewController.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewController.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewController.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewController~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/Presentation/RouteSearch/RouteSearchViewModel.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewModel.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewModel.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewModel.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewModel.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewModel.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewModel.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewModel.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/RouteSearchViewModel~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/MakeMyDriveFun/SceneDelegate.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/SceneDelegate.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/SceneDelegate.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/SceneDelegate.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/SceneDelegate.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/SceneDelegate.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/SceneDelegate.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/SceneDelegate.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/SceneDelegate~partial.swiftmodule"
+  },
+  "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/dwbessa/projects/iOS/MakeMyDriveFun/build/MakeMyDriveFun.build/Debug-iphoneos/MakeMyDriveFun.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}
